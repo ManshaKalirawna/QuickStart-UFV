@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to UFV | Orientation</title>
+  <link rel="stylesheet" type="text/css" href="../styles/Orientation.css">
+  <link rel="icon" type="image/jpg" href="../images/ufvlogo.jpg">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="welcomeheader">
+      <a href="../Home.html"><img id="headerimg" src="../images/ufvlogo-transparent.png" alt="UFV Logo" /></a>
+      <h1 id="headertitle">Welcome to </br>UFV</h1>
+    </div>
+    <div class="orientationheader">
+      <h1>ORIENTATION PORTAL</h1>
+    </div>
+  </header>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleNavbar()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="navigation">
+      <a href="../Home.html">HOME</a>
+      <a href="../pages/Orientation.html">ORIENTATION</a>
+      <a href="../pages/Perks.html">PERKS</a>
+      <a href="../pages/About.html">ABOUT</a>
+      <a href="../pages/Explore.html">EXPLORE</a>
+      <a href="../pages/Gallery.html">GALLERY</a>
+      <a href="../pages/Contact.html">CONTACT</a>
+      <a href="../pages/Departments.html">DEPARTMENTS</a>
+      <a href="../pages/References.html">REFERENCES</a>
+    </div>
+    <div class="employeebutton">
+      <a href="../pages/login.html">EMPLOYEE LOGIN</a>
+    </div>
+  </nav>
+
+  <div class="orientation-banner">
+    <p>
+      🎉 Welcome to UFV Orientation Portal!
+      📋 Don't miss completing your onboarding checklist!
+      🌟 Join a club and start your UFV journey today!
+    </p>
+  </div>
+
+  <main class="main">
+    <div class="orientationmain">
+      <div class="newemployeeform">
+        <h1>New Employee Orientation Form</h1>
+        <form action="../phpforms/add_employee.php" method="POST">
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required><br><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="position">Position:</label><br>
+          <input type="text" id="position" name="position" required><br><br>
+
+          <label for="department">Department:</label><br>
+          <input type="text" id="department" name="department" required><br><br>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div class="checklist-container">
+        <h1>New Employee Onboarding Checklist</h1>
+        <br>
+        <div class="day">
+          <button class="collapsible">Day 1 ↓</button>
+          <div class="content">
+            <ul>
+              <li>Complete HR paperwork (tax forms, direct deposit, etc.)</li>
+              <li>Get employee ID and login credentials.</li>
+              <li>Office tour and workspace setup.</li>
+              <li>Introduction to the team and manager.</li>
+              <li>Orientation session about company values and policies.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="day">
+          <button class="collapsible">Day 2 ↓</button>
+          <div class="content">
+            <ul>
+              <li>IT setup: email, software, and tools configuration.</li>
+              <li>Overview of key responsibilities and role expectations.</li>
+              <li>Schedule meetings with immediate teammates.</li>
+              <li>Enroll in mandatory training programs.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="day">
+          <button class="collapsible">Day 3 ↓</button>
+          <div class="content">
+            <ul>
+              <li>Learn about department-specific workflows and tools.</li>
+              <li>Introduction to communication channels (e.g., Slack, Teams).</li>
+              <li>Review organizational structure and key departments.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="day">
+          <button class="collapsible">Day 4 ↓</button>
+          <div class="content">
+            <ul>
+              <li>Explore company resources (intranet, knowledge base).</li>
+              <li>Attend a team meeting to understand ongoing projects.</li>
+              <li>Start working on a small task or project.</li>
+              <li>Address any questions or concerns.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="day">
+          <button class="collapsible">Day 5 ↓</button>
+          <div class="content">
+            <ul>
+              <li>Feedback session with the manager on the onboarding process.</li>
+              <li>Set up 1:1 with team leads for deeper discussions.</li>
+              <li>Final Q&A to clarify any outstanding points.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="required-documents">
+      <h2>Documents Required for Onboarding</h2>
+      <p>To complete your onboarding process smoothly, please ensure you bring the following documents:</p>
+      <ul>
+        <li><strong>Government-Issued Identification:</strong> Passport, Driver's License, or SIN Card.</li>
+        <li><strong>Tax Forms:</strong> Federal and Provincial tax forms (e.g., TD1).</li>
+        <li><strong>Bank Information:</strong> Voided cheque or bank account details for direct deposit.</li>
+        <li><strong>Proof of Work Eligibility:</strong> Work Permit, PR Card, or Citizenship Certificate (Passport).
+        </li>
+        <li><strong>Emergency Contact Information:</strong> Contact details of a trusted person.</li>
+        <li><strong>Offer Letter/Contract:</strong> Signed copy of your offer letter.</li>
+      </ul>
+    </div>
+
+    <br>
+
+    <div class="ufv-clubs">
+      <h2>UFV Clubs & Associations</h2>
+      <p>Explore diverse clubs and associations at UFV that cater to academic, cultural, recreational, and advocacy
+        interests.</p>
+
+      <div class="clubimage">
+        <img src="../images/ufvclubs.png" alt="">
+        <figcaption>(Clubs & Associations — UFV Student Union Society, n.d.)</figcaption>
+      </div>
+
+      <div class="club-container">
+        <div class="club-card">
+          <h3>Biology and Chemistry Student Association</h3>
+          <p>Engage with students interested in biological and chemical sciences through events and networking.</p>
+          <a
+            href="https://www.ufv.ca/science/student-opportunities-information-and-news/science-clubs-and-associations/">Learn
+            More</a>
+        </div>
+
+        <div class="club-card">
+          <h3>UFV Japanese Culture Club</h3>
+          <p>Celebrate and explore Japanese culture, including language, traditions, and pop culture.</p>
+          <a href="https://docs.ufvsus.ca/current_clubs.html">Learn More</a>
+        </div>
+
+        <div class="club-card">
+          <h3>Student Leisure Outdoor and Wilderness Club (SLOW)</h3>
+          <p>Join outdoor activities and adventures to explore nature and connect with peers.</p>
+          <a href="https://docs.ufvsus.ca/current_clubs.html">Learn More</a>
+        </div>
+
+        <div class="club-card">
+          <h3>Wildlife Protection Club</h3>
+          <p>Raise awareness about conservation and endangered species in British Columbia.</p>
+          <a href="https://docs.ufvsus.ca/current_clubs.html">Learn More</a>
+        </div>
+      </div>
+      <br>
+      <a href="https://ufvsus.ca/clubs-associations">Explore More Clubs and Associations on UFVSUS Club Directory!</a>
+    </div>
+
+  </main>
+  <button id="backtotop">⬆</button>
+
+  <footer>
+    <section class="footer1">
+      <img src="../images/instalogo.png" id="instalogo">
+      <h4>123-456-7890</h4>
+    </section>
+    <section class="footer2">
+      <p>&copy; 2024 Mansha Kalirawna. All rights reserved.</p>
+    </section>
+  </footer>
+
+  <script src="../javascript/orientation.js"></script>
+  <script src="../javascript/home.js"></script>
+
+</body>

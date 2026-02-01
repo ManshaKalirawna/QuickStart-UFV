@@ -1,0 +1,483 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+}
+
+header {
+    background-color: #00703C;
+    /* UFV green */
+    color: #fff;
+    text-align: left;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    overflow: break-word;
+}
+
+.welcomeheader {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#headertitle {
+    line-height: 40px;
+}
+
+#headerimg {
+    position: inherit;
+    width: auto;
+    height: 80px;
+    align-content: center;
+}
+
+.orientationheader {
+    font-size: 0.9rem;
+}
+
+.navbar {
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding-inline: 9vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navigation {
+    flex: 2;
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar a {
+    color: #fff;
+    padding: 0 20px;
+    text-decoration: none;
+    height: 50px;
+    align-content: center;
+}
+
+.navbar a:hover {
+    background-color: #00703C;
+    transition: background-color 0.2s ease-in;
+}
+
+.employeebutton {
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar {
+    background-color: #7cb232;
+    color: #fff;
+    width: 15vw;
+    padding: 20px;
+    min-height: calc(100vh - 150px);
+}
+
+.sidebar h2 {
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    background-color: #00703C;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.sidebar ul li:hover {
+    background-color: #004d40;
+}
+
+.main-content {
+    flex: 1;
+    padding: 5vh 5vh 5vh 5vh;
+}
+
+.content-section {
+    display: none;
+    padding: 2vw;
+}
+
+.content-section h1 {
+    color: #00703C;
+    margin-bottom: 20px;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.content-section h2 {
+    font-size: 1.6em;
+    color: #00703C;
+}
+
+.hikecontainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30vw, 1fr));
+    gap: 1vw;
+    padding: 10px;
+}
+
+.hikes {
+    width: auto;
+    height: auto;
+    padding: 2vw;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    margin: 15px 0;
+}
+
+.hikesimage {
+    position: relative;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.hikesimage img {
+    width: 100%;
+    height: 30%; /* Scale the image to fit the width of the container */
+    object-fit: contain; /* Ensures the image is fully visible within the container */
+    display: block; /* Removes extra spacing below the image */
+}
+
+figcaption {
+    text-align: center;
+    font-size: 0.75em;
+}
+
+.hikesdesc {
+    margin: 0; /* Remove unnecessary margin */
+    padding: 0; /* Remove unnecessary padding */
+}
+
+.hikesdesc h3 {
+    font-size: 1.4em;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+}
+
+.hikes ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.hikes ul li {
+    font-size: 1em;
+    margin-bottom: 8px;
+}
+
+.hikesdesc p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+    margin: 0; /* Reset default margins */
+}
+.hikes:hover {
+    transform: translateY(-5px);
+    border-left-color: #2980b9;
+    transition: transform 0.2s ease-in;
+}
+
+#westcoast {
+    flex-direction: row-reverse;
+}
+
+#garibaldilake {
+    flex-direction: row-reverse;
+}
+
+button {
+    width: auto;
+    height: auto;
+    padding: 15px;
+    margin: 15px 0px 0px 0px;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #c8e6c9;
+    transition: background-color 0.2s ease-in;
+}
+
+button a {
+    color: white;
+}
+
+.tipsforhiking {
+    width: 100%;
+    padding: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.tipsforhiking ul {
+    list-style: none; /* Remove default bullet points */
+    padding-left: 0;
+    margin: 10px 0;
+}
+
+.tipsforhiking ul li {
+    margin-bottom: 15px;
+    font-size: 1em;
+    color: #333;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tipsforhiking ul li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.tipsforhiking ul li::before {
+    content: "✔"; /* Add a checkmark symbol before each item */
+    color: #7cb232;
+    font-size: 1.3em;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+
+
+@media screen and (max-width: 1440px) {
+
+    main {
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .sidebar {
+        width: 100%; /* Full width for the sidebar */
+        padding: 15px; /* Adjust padding */
+        position: relative; /* Ensure it stacks properly */
+        min-height: auto; /* Reset min-height for smaller screens */
+        text-align: center; /* Center-align text */
+    }
+
+    .sidebar ul {
+        display: flex; /* Change layout to horizontal for navigation links */
+        flex-wrap: wrap; /* Wrap items to the next line if needed */
+        justify-content: center; /* Center-align items */
+        padding: 0; /* Remove extra padding */
+    }
+
+    .sidebar ul li {
+        margin: 10px 10px; 
+        width: auto; 
+        padding: 8px 15px; 
+        font-size: 1rem;
+    }
+
+    /* Main content adjustments */
+    .main-content {
+        width: 90vw;
+        padding: 15px; /* Reduce padding for smaller screens */
+    }
+
+    .hikecontainer {
+        width: 90vw;
+        grid-template-columns: 1fr;
+    }
+
+    .hikesimage {
+        position: relative;
+        width: fit-content;
+        margin-bottom: 10px;
+    }
+
+    .hikes {
+        margin-inline: auto;
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column; 
+        height: auto;
+        padding: 5vw;
+        align-items: flex-end;
+        gap: 30px;
+    }
+    
+    .navigation {
+        display: none; 
+        flex-direction: column; 
+        align-items: center; 
+    }
+    
+    .navigation a {
+        padding: 10px 0; 
+        font-size: 0.9rem; 
+        width: 100%; 
+        text-align: center; 
+    }
+    
+    .navbar.open .navigation {
+        display: flex; 
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .employeebutton {
+        display: none; /* Hide employee login button (can move to links) */
+    }
+    
+    /* Hamburger menu styles */
+    .hamburger {
+        display: flex; /* Show hamburger menu on small screens */
+        flex-direction: column;
+        justify-content: space-around;
+        width: 30px;
+        height: 25px;
+        cursor: pointer;
+    }
+    
+    .hamburger div {
+        width: 100%;
+        height: 3px;
+        background-color: #fff; /* Same color as navbar links */
+        transition: all 0.3s ease;
+    }
+    
+    /* Hamburger menu animations */
+    .hamburger.active div:nth-child(1) {
+        transform: translateY(10px) rotate(45deg);
+    }
+    
+    .hamburger.active div:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active div:nth-child(3) {
+        transform: translateY(-10px) rotate(-45deg);
+    }
+    
+    /* Header adjustments */
+    header {
+        flex-direction: column; /* Stack the header elements */
+        height: auto;
+        padding: 10px;
+        text-align: center;
+    }
+    
+    #headerimg {
+        height: 50px; /* Reduce logo size */
+    }
+    
+    #headertitle {
+        font-size: 1.5rem;
+        line-height: normal;
+        margin: 10px 0;
+    }
+    
+    .orientationheader h1 {
+        font-size: 1.5rem; /* Adjust orientation header font size */
+    }
+    
+    /* Navbar adjustments */
+    .navbar {
+        flex-direction: column; /* Stack navigation items */
+        height: auto;
+        padding-inline: 5vw;
+    }
+    
+    .navbar a {
+        font-size: 0.9rem;
+        padding: 10px 0;
+        text-align: center;
+    }
+    
+    .employeebutton {
+        height: auto;
+        justify-content: center;
+    }
+    
+    
+    
+    /* Footer adjustments */
+    .footer1 {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    
+    .footer2 {
+        font-size: 0.8rem;
+    }
+    
+    #instalogo {
+        height: 40px;
+        width: 40px;
+    }
+    
+    /* Back to top button adjustments */
+    #backtotop {
+        bottom: 15px;
+        right: 15px;
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}

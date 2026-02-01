@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to UFV | Contact</title>
+  <link rel="stylesheet" type="text/css" href="../styles/Contact.css">
+  <link rel="icon" type="image/jpg" href="../images/ufvlogo.jpg">
+
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="welcomeheader">
+      <a href="../Home.html"><img id="headerimg" src="../images/ufvlogo-transparent.png" alt="UFV Logo" /></a>
+      <h1 id="headertitle">Welcome to </br>UFV</h1>
+    </div>
+    <div class="orientationheader">
+      <h1>ORIENTATION PORTAL</h1>
+    </div>
+  </header>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleNavbar()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="navigation">
+      <a href="../Home.html">HOME</a>
+      <a href="../pages/Orientation.html">ORIENTATION</a>
+      <a href="../pages/Perks.html">PERKS</a>
+      <a href="../pages/About.html">ABOUT</a>
+      <a href="../pages/Explore.html">EXPLORE</a>
+      <a href="../pages/Gallery.html">GALLERY</a>
+      <a href="../pages/Contact.html">CONTACT</a>
+      <a href="../pages/Departments.html">DEPARTMENTS</a>
+      <a href="../pages/References.html">REFERENCES</a>
+    </div>
+    <div class="employeebutton">
+      <a href="../pages/login.html">EMPLOYEE LOGIN</a>
+    </div>
+  </nav>
+
+  <!-- Main Content Section -->
+  <main class="main">
+    <section id="home">
+      <h2>Contact Us </h2>
+      <p>This is the home section of the website.</p>
+    </section>
+
+    <section id="contact">
+      <h2>For General Inquiries:</h2>
+      <p>Email us at: <a href="mailto:mansha.kalirawna@student.ufv.ca">mansha.kalirawna@student.ufv.ca</a></p>
+      <p>Toll Free: 123-456-7890</p>
+      <p>Telephone: 778-111-1111</p>
+    </section>
+
+    <section id="form">
+      <h2>Contact Form</h2><br>
+      <form action="../phpforms/contactform.php" method="POST" class="contactform">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" required></textarea><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+    <button id="backtotop">⬆</button>
+  </main>
+  
+  <!-- Footer Section -->
+  <footer>
+    <section class="footer1">
+      <img src="../images/instalogo.png" id="instalogo">
+      <h4>123-456-7890</h4>
+    </section>
+    <section class="footer2">
+      <p>&copy; 2024 Mansha Kalirawna. All rights reserved.</p>
+    </section>
+  </footer>
+  <script src="../javascript/home.js"></script>
+</body>
+
+</html>

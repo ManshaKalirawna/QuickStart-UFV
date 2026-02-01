@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to UFV | Home</title>
+  <link rel="stylesheet" type="text/css" href="./styles/Home.css">
+  <link rel="icon" type="image/jpg" href="./images/ufvlogo.jpg">
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="header">
+    <div class="welcomeheader">
+      <a href="Home.html"><img id="headerimg" src="./images/ufvlogo-transparent.png" alt="UFV Logo" /></a>
+      <h1 id="headertitle">Welcome to </br>UFV</h1>
+    </div>
+    <div class="orientationheader">
+      <h1>ORIENTATION PORTAL</h1>
+    </div>
+  </header>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleNavbar()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="navigation">
+      <a href="./Home.html">HOME</a>
+      <a href="./pages/Orientation.html">ORIENTATION</a>
+      <a href="./pages/Perks.html">PERKS</a>
+      <a href="./pages/About.html">ABOUT</a>
+      <a href="./pages/Explore.html">EXPLORE</a>
+      <a href="./pages/Gallery.html">GALLERY</a>
+      <a href="./pages/Contact.html">CONTACT</a>
+      <a href="./pages/Departments.html">DEPARTMENTS</a>
+      <a href="./pages/References.html">REFERENCES</a>
+    </div>
+    <div class="employeebutton">
+      <a href="./pages/login.html">EMPLOYEE LOGIN</a>
+    </div>
+  </nav>
+
+  <!-- Main Content Section -->
+  <div class="container">
+    <main class="main">
+      <section id="home">
+        <h2>Welcome to UFV! - Your Journey Starts Here!</h2>
+        </br>
+        <p>"Welcome to the University of the Fraser Valley! We are thrilled to have you join our team. At UFV, we value
+          innovation, community, and growth. This website is designed to guide you through the onboarding process and
+          help
+          you feel at home in our community. Explore our campus, learn about our departments, and discover all the
+          resources available to you as a UFV team member."</p><br>
+        <p>Start your onboarding journey by exploring the resources below. Whether it's understanding workplace
+          policies,
+          finding your department, or learning about employee benefits, we've got you covered!</p>
+        </br>
+        <div class="homebuttons">
+          <a href="./pages/Orientation.html"><button>Start Your Orientation Here!</button></a>
+          <a href="./pages/Departments.html"><button>Explore Departments</button></a>
+          <a href="./pages/Perks.html"><button>Explore Your Employee Perks!</button></a>
+        </div>
+      </section>
+
+      <div class="creative-marquee">
+        <div class="marquee-content">
+          <span>🎉 Welcome to UFV Orientation Portal! </span>
+          <span>📋 Complete Your Onboarding Checklist Today! </span>
+          <span>🔑 Don't Forget to Log in via the Employee Portal! </span>
+          <span>📂 Bring Required Documents for a Smooth Start! </span>
+          <span>💌 Have Questions? Use the Contact Form to Reach Us!</span>
+        </div>
+      </div>
+
+      <div class="homebanner">
+        <img src="./images/homebanner.webp" alt="">
+        <img src="./images/homebanner1.webp" alt="">
+      </div>
+
+      <section id="welcomevideo">
+        <h2>A Message for our New Employees!</h2>
+        <p>Here's a welcome message from our team - </p>
+        <video controls>
+          <source src="./images/orientation.mp4">
+        </video>
+      </section>
+
+      <section class="newemployeeresources">
+        <h2>Resources for New Employees</h2>
+        <ul>
+          <a href="https://www.ufv.ca/hr/compensation-benefits/compensation/#d.en.1010002">
+            <li>Payroll</li>
+          </a>
+          <a href="https://www.ufv.ca/parking/">
+            <li>Parking at UFV</li>
+          </a>
+          <a href="https://www.ufv.ca/directory/">
+            <li>Employee and Department Directory</li>
+          </a>
+          <a href="https://www.ufv.ca/campuscard/campus-card/">
+            <li>Get your Campus Card</li>
+          </a>
+          <a href="https://www.ufv.ca/about/ufv-a-z/">
+            <li>UFV Websites</li>
+          </a>
+        </ul>
+      </section>
+
+      <section id="explorecampus">
+        <h2>Explore Our Campus</h2>
+        <p>Click on the Campus location to explore the Key Buildings and Parking Locations:</p>
+        <div class="campuscollapse">
+          <h3>↓ Abbotsford Campus</h3>
+          <div class="mapcollapse">
+            <iframe src="https://www.google.com/maps/d/embed?mid=1Wva0xM3t0IxSxfkFw8sQ6omvCFc&ehbc=2E312F"></iframe>
+          </div>
+        </div>
+        <div class="campuscollapse">
+          <h3>↓ Chilliwack Campus</h3>
+          <div class="mapcollapse">
+            <iframe src="https://www.google.com/maps/d/embed?mid=1eB1aCelJouDopOb2hkAQJXYKIzc&ehbc=2E312F"></iframe>
+          </div>
+        </div>
+      </section>
+      <button id="backtotop">⬆</button>
+    </main>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <section class="footer1">
+      <img src="./images/instalogo.png" id="instalogo">
+      <h4>123-456-7890</h4>
+    </section>
+    <section class="footer2">
+      <p>&copy; 2024 Mansha Kalirawna. All rights reserved.</p>
+    </section>
+  </footer>
+  <script src="./javascript/home.js"></script>
+
+</body>
+
+</html>

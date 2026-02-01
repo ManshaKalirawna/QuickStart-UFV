@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to UFV | Explore</title>
+  <link rel="stylesheet" type="text/css" href="../styles/Explore.css">
+  <link rel="icon" type="image/jpg" href="../images/ufvlogo.jpg">
+</head>
+
+<body>
+  <header class="header">
+    <div class="welcomeheader">
+      <a href="../Home.html"><img id="headerimg" src="../images/ufvlogo-transparent.png" alt="UFV Logo" /></a>
+      <h1 id="headertitle">Welcome to </br>UFV</h1>
+    </div>
+    <div class="orientationheader">
+      <h1>ORIENTATION PORTAL</h1>
+    </div>
+  </header>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleNavbar()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="navigation">
+      <a href="../Home.html">HOME</a>
+      <a href="../pages/Orientation.html">ORIENTATION</a>
+      <a href="../pages/Perks.html">PERKS</a>
+      <a href="../pages/About.html">ABOUT</a>
+      <a href="../pages/Explore.html">EXPLORE</a>
+      <a href="../pages/Gallery.html">GALLERY</a>
+      <a href="../pages/Contact.html">CONTACT</a>
+      <a href="../pages/Departments.html">DEPARTMENTS</a>
+      <a href="../pages/References.html">REFERENCES</a>
+    </div>
+    <div class="employeebutton">
+      <a href="../pages/login.html">EMPLOYEE LOGIN</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <div class="sidebar">
+      <h2>Explore BC</h2>
+      <ul>
+        <li onclick="showContent('bc')">Explore BC</li>
+        <li onclick="showContent('vancouver')">Vancouver</li>
+        <li onclick="showContent('fraser-valley')">Fraser Valley</li>
+      </ul>
+    </div>
+
+    <div class="main-content">
+
+
+      <div id="bc" class="content-section active">
+        <h1>Explore British Columbia</h1>
+        <p>British Columbia (BC) offers stunning natural beauty, from majestic mountains to serene coastal beaches.
+          Popular attractions include Yoho National Park, the Okanagan Valley, and the rugged Pacific Rim.</p>
+        <p>British Columbia is a paradise for hikers, offering some of the most stunning trails in the world. With its
+          diverse landscapes ranging from coastal rainforests and alpine meadows to rugged mountains and serene lakes,
+          the province caters to adventurers of all skill levels. Whether you're seeking a challenging climb, a
+          leisurely stroll, or breathtaking vistas, B.C. has it all.</p>
+        <br>
+
+        <h2>Top 5 Hikes in British Columbia!</h2>
+
+        <br>
+        <div class="hikecontainer">
+          <div class="hikes" id="stawamus">
+            <div class="hikesimage">
+              <img src="../images/stawamus.webp">
+              <figcaption>(Stawamus Chief Provincial Park | Tourism Squamish, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>The Stawamus Chief (Squamish)</h3>
+              <ul>
+                <strong>
+                  <li>Difficulty: Moderate to Difficult</li>
+                </strong>
+                <strong>
+                  <li>Length: 11 km (6.8 miles), 3-6 hours</li>
+                </strong>
+              </ul>
+              <p>One of the largest granite monoliths in the world. Panoramic views of Howe Sound, Squamish Valley, and
+                the
+                surrounding mountains. Three peaks to choose from, each offering unique vantage points.</p>
+            </div>
+            <br>
+            <a href="https://bcparks.ca/stawamus-chief-park/"><button>Explore Now</button></a>
+          </div>
+
+          <div class="hikes" id="garibaldilake">
+            <div class="hikesimage">
+              <img src="../images/garibaldilake.jpg">
+              <figcaption>(Garibaldi Lake in Autumn, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Garibaldi Lake (Garibaldi Provincial Park)</h3>
+              <ul>
+                <strong>
+                  <li>Difficulty: Moderate</li>
+                </strong>
+                <strong>
+                  <li>Length: 18 km (11 miles) round-trip, 5-7 hours</li>
+                </strong>
+              </ul>
+              <p>A turquoise glacier-fed lake surrounded by snow-capped mountains. Lush meadows filled with wildflowers
+                in the summer.
+                Opportunities to extend the hike to Panorama Ridge or Black Tusk for even more spectacular views.</p>
+            </div>
+            <br>
+            <a href="https://bcparks.ca/garibaldi-park/"><button>Explore Now</button></a>
+          </div>
+
+          <div class="hikes" id="grouse">
+            <div class="hikesimage">
+              <img src="../images/grousemountain.webp">
+              <figcaption>(Nast, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>The Grouse Grind (North Vancouver)</h3>
+              <ul>
+                <strong>
+                  <li>Difficulty: Difficult</li>
+                </strong>
+                <strong>
+                  <li>Length: 2.9 km (1.8 miles), 1-2 hours</li>
+                </strong>
+              </ul>
+              <p>Known as "Mother Nature's Stairmaster," this trail is a steep climb up Grouse Mountain.
+                Sweeping views of Vancouver and the Burrard Inlet from the top.
+                Finish with a ride down the Skyride gondola.
+              </p>
+              <br>
+              <a href="https://www.cntraveler.com/activities/vancouver/grouse-mountain"><button>Explore Now</button></a>
+            </div>
+          </div>
+
+          <div class="hikes" id="westcoast">
+            <div class="hikesimage">
+              <img src="../images/westcoast.jpg">
+              <figcaption>(Pederson, 2021)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>West Coast Trail (Vancouver Island)</h3>
+              <ul>
+                <strong>
+                  <li>Difficulty: Difficult</li>
+                </strong>
+                <strong>
+                  <li>Length: 75 km (46.6 miles), 5-7 days</li>
+                </strong>
+              </ul>
+              <p>A legendary multi-day trek through Pacific Rim National Park Reserve.
+                Experience rugged coastlines, sandy beaches, and lush rainforests.
+                Cross suspension bridges, climb ladders, and camp in remote wilderness.</p>
+            </div>
+            <br>
+            <a href="https://www.kateepederson.com/blog/west-coast-trail"><button>Explore Now</button></a>
+          </div>
+
+          <div class="hikes" id="joffre">
+            <div class="hikesimage">
+              <img src="../images/joffre.webp">
+              <figcaption>(BritishColumbia.com, 2024)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Joffre Lakes (Pemberton)</h3>
+              <ul>
+                <strong>
+                  <li>Difficulty: Moderate</li>
+                </strong>
+                <strong>
+                  <li>Length: 10 km (6.2 miles) round-trip, 3-5 hours</li>
+                </strong>
+              </ul>
+              <p>Three stunning glacier-fed lakes, each more beautiful than the last.
+                Views of Matier Glacier and rugged alpine scenery.
+                Accessible for most hikers, but the incline can be challenging at times.</p>
+            </div>
+            <br>
+            <a href="https://britishcolumbia.com/exploring-joffre-lakes-british-columbia/"><button>Explore
+                Now</button></a>
+          </div>
+        </div>
+
+        <br>
+
+
+        <section class="tipsforhiking">
+          <h2>Tips for Hiking in B.C.</h2>
+          <ul>
+            <li><strong>Check the Weather</strong></li>
+            <li><strong>Hike in a Group</strong></li>
+            <li><strong>Be Prepared for Bear Encounters</strong></li>
+            <li><strong>Stick Together & Arrange a Meeting Point</strong></li>
+            <li><strong>Set Off Early</strong></li>
+          </ul>
+        </section>
+
+
+
+      </div>
+
+      <div id="vancouver" class="content-section">
+        <h1>Explore Vancouver</h1>
+        <p>Vancouver, nestled between the Pacific Ocean and the Coast Mountains, is a vibrant city that seamlessly
+          blends urban sophistication with breathtaking natural beauty. Its diverse neighborhoods, rich cultural
+          tapestry, and stunning landscapes make it a must-visit destination.
+        </p>
+        <p>The City of Vancouver is a coastal, seaport city on the mainland of British Columbia. Located on the western
+          half of the Burrard Peninsula, Vancouver is bounded to the north by English Bay and the Burrard Inlet and to
+          the south by the Fraser River.
+          The City of Burnaby lies to the east and the Strait of Georgia to the west. Vancouver Island, across the
+          Strait of Georgia, shields Vancouver from the Pacific Ocean.</p>
+        <br>
+
+        <h2>Top 5 Places to Visit in Vancouver!</h2>
+
+        <div class="hikecontainer">
+          <div class="hikes" id="stawamus">
+            <div class="hikesimage">
+              <img src="../images/stanleypark.jpg">
+              <figcaption>(22 Top Tourist Attractions & Places to Visit in Vancouver, BC, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Stanley Park</h3>
+              <ul>
+                <strong>
+                  <li>Relaxing</li>
+                </strong>
+              </ul>
+              <p>Stanley Park is a lush peninsula of huge trees adjacent to Downtown Vancouver. If you are looking to
+                get outside and enjoy some nature, this is the best place to visit in Vancouver. A paved seawall path
+                encircles the green space and is a wonderful place to explore on foot or by bicycle.
+              </p>
+            </div>
+            <br>
+            <a href="https://vancouver.ca/parks-recreation-culture/stanley-park.aspx/"><button>Explore Now</button></a>
+          </div>
+
+          <div class="hikes" id="garibaldilake">
+            <div class="hikesimage">
+              <img src="../images/granvilleisland.jpg">
+              <figcaption>(Alexander College, 2024)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Granville Island</h3>
+              <ul>
+                <strong>
+                  <li>Exciting</li>
+                </strong>
+              </ul>
+              <p>it offers the most activities when the weather is warm. Consider renting a kayak to explore the marinas
+                or passing some time at the free water park. Located less than 2 miles southwest of Vancouver's Yaletown
+                neighborhood, the island is accesible from central Vancouver by bus, car and ferry daily. If you're
+                coming from downtown, the No. 50 False Creek stops near Granville Island. The public market is open
+                daily from 9 a.m. to 6 p.m.; some retail shops operate on different hours. Entry to the island is free,
+                but specific attractions may charge admission. </p>
+            </div>
+            <br>
+            <a href="https://travel.usnews.com/Vancouver_Canada/Things_To_Do/Granville_Island_35514/"><button>Explore
+                Now</button></a>
+          </div>
+
+          <div class="hikes" id="grouse">
+            <div class="hikesimage">
+              <img src="../images/capilanosuspension.jpeg">
+              <figcaption>(Serena, 2024)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Capilano Suspension Bridge</h3>
+              <ul>
+                <strong>
+                  <li>Adventurous</li>
+                </strong>
+              </ul>
+              <p>On Vancouver’s North Shore, the Capilano Suspension Bridge is the most popular choice, enjoyed by
+                visitors since it was first built in 1883. As the world’s longest and highest suspension bridge,
+                dangling 230ft high above the Capilano River and stretching 450ft long, it’s certainly a must-visit
+                site. It's especially breathtaking from November to January, when it’s fully illuminated with more than
+                50,000 lights for the annual Canyon Lights event.
+              </p>
+              <br>
+              <a href="https://www.lonelyplanet.com/articles/top-things-to-do-in-vancouver"><button>Explore
+                  Now</button></a>
+            </div>
+          </div>
+
+          <div class="hikes" id="westcoast">
+            <div class="hikesimage">
+              <img src="../images/scienceworld.jpg">
+              <figcaption>(Pederson, 2021)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Science World</h3>
+              <ul>
+                <strong>
+                  <li>Interesting</li>
+                </strong>
+              </ul>
+              <p>The futuristic sphere-like building of Science World is home to a child-friendly exploration center
+                that explains phenomena through 12 hands-on exhibits and demonstrations. Themes include water, air,
+                motion, and invention.
+
+                Visiting exhibits are often impressive and part of world tours. The building, which is an unmistakable
+                waterfront landmark in Vancouver, was originally built for Expo 86, a World's Fair (22 Top Tourist
+                Attractions & Places to Visit in Vancouver, BC, n.d.).</p>
+            </div>
+            <br>
+            <a href="https://www.planetware.com/tourist-attractions-/vancouver-cdn-bc-bcv.htm#CDN-BC-BCSCI"><button>Explore
+                Now</button></a>
+          </div>
+
+          <div class="hikes" id="joffre">
+            <div class="hikesimage">
+              <img src="../images/vancouveraquarium.jpg">
+              <figcaption>(22 Top Tourist Attractions & Places to Visit in Vancouver, BC, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Vancouver Aquarium</h3>
+              <ul>
+                <strong>
+                  <li>Lovely!</li>
+                </strong>
+              </ul>
+              <p>A trip with the family to Stanley Park for most folks would be incomplete without visiting the
+                Vancouver Aquarium. This wonderful facility teaches young and old about the wonders of the ocean and how
+                we can protect it (22 Top Tourist Attractions & Places to Visit in Vancouver, BC, n.d.).</p>
+            </div>
+            <br>
+            <a href="https://www.planetware.com/tourist-attractions-/vancouver-cdn-bc-bcv.htm#h_5"><button>Explore
+                Now</button></a>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+      <div id="fraser-valley" class="content-section">
+        <h1>Explore Fraser Valley</h1>
+        <p>The Fraser Valley, located just east of Vancouver, British Columbia, is a region renowned for its diverse
+          landscapes, rich cultural heritage, and abundant recreational opportunities. From lush farmlands and historic
+          towns to majestic mountains and serene lakes, the Fraser Valley offers a multitude of experiences for visitors
+          and residents alike.</p>
+
+        <div class="hikecontainer">
+          <div class="hikes" id="stawamus">
+            <div class="hikesimage">
+              <img src="../images/harrisonhotsprings.jpg">
+              <figcaption>(Our Hot Springs - Harrison Hot Springs, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Harrison Hot Springs</h3>
+              <ul>
+                <strong>
+                  <li>Calming</li>
+                </strong>
+              </ul>
+              <p>An enchanting little village on the south end of the Fraser Valley, Harrison Hot Springs is widely
+                known for its namesake, the hot springs.
+                The springs were discovered in 1858 by settlers. Over time, people discovered that the springs are a
+                combination of Potash and Sulphur, which come up to the high temperatures of 40 degrees celsius and 60
+                degrees celsius.
+                Water in pumped in from the outdoor springs into one visitors can use at a reasonable 38 degrees
+                celsius. If you need a short getaway that includes a built in spa, this is the place to go (Now, 2024).
+              </p>
+            </div>
+            <br>
+            <a href="https://604now.com/explore-fraser-valley-hidden-gems/"><button>Explore Now</button></a>
+          </div>
+
+          <div class="hikes" id="garibaldilake">
+            <div class="hikesimage">
+              <img src="../images/cultuslake.jpg">
+              <figcaption>(Cultus Lake Park | BC Parks, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Cultus Lake</h3>
+              <ul>
+                <strong>
+                  <li>Cool!</li>
+                </strong>
+              </ul>
+              <p>As one of the most popular destination areas in the Lower Mainland, Cultus Lake Park is characterized
+                by a large, warm freshwater lake and scenic forest-clad mountains. The park is almost evenly divided
+                between the northwest and southeast sides of Cultus Lake. The northwest portion is mostly undeveloped
+                with the visitor-oriented facilities confined to the southeast portion. </p>
+            </div>
+            <br>
+            <a href="https://bcparks.ca/cultus-lake-park/"><button>Explore
+                Now</button></a>
+          </div>
+
+          <div class="hikes" id="grouse">
+            <div class="hikesimage">
+              <img src="../images/othellotunnels.jpg">
+              <figcaption>(Coquihalla Canyon Park | BC Parks, n.d.)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Othello Tunnels</h3>
+              <ul>
+                <strong>
+                  <li>Adventurous</li>
+                </strong>
+              </ul>
+              <p>A straight line of tunnels was built through it which are known now as the Othello Tunnels. There are
+                spectacular viewing opportunities available on the trail, through the tunnels, and on the bridges. This
+                park highlights the Kettle Valley Railway grade that passes through the canyon and five tunnels which
+                were built in 1914.
+              </p>
+              <br>
+              <a href="https://bcparks.ca/coquihalla-canyon-park/"><button>Explore
+                  Now</button></a>
+            </div>
+          </div>
+
+          <div class="hikes" id="westcoast">
+            <div class="hikesimage">
+              <img src="../images/sunflower.jpg">
+              <figcaption>(Bpolack, 2024)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Harrison Sunflower Festival</h3>
+              <ul>
+                <strong>
+                  <li>Interesting</li>
+                </strong>
+              </ul>
+              <p>Explore three kilometres of pathways through 20 acres of beautiful backdrops, including 45 varieties of
+                sunflowers, other summer flowers, and a large field of barley this year! Other photo opportunities to
+                capture include several swing sets, antique tractors and horse carts, vintage bicycles, a 1950’s
+                convertible, a 1965 Airstream trailer, and raised platforms that make it easy to stage your own family
+                or group portrait (Bpolack, 2024).</p>
+            </div>
+            <br>
+            <a href="https://harrisonsunflowerfest.com/"><button>Explore
+                Now</button></a>
+          </div>
+
+          <div class="hikes" id="joffre">
+            <div class="hikesimage">
+              <img src="../images/airshshow.webp">
+              <figcaption>(Abbotsford International Airshow, 2024)</figcaption>
+            </div>
+            <br>
+            <div class="hikesdesc">
+              <h3>Abbotsford International Airshow</h3>
+              <ul>
+                <strong>
+                  <li>Alderaline!</li>
+                </strong>
+              </ul>
+              <p>The Abbotsford International Airshow is held annually on the second Friday, Saturday and Sunday in
+                August at Abbotsford International Airport in Abbotsford, British Columbia, Canada (Abbotsford International Airshow, 2024).</p>
+            </div>
+            <br>
+            <a href="https://abbotsfordairshow.com/"><button>Explore
+                Now</button></a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+  <script src="../javascript/home.js"></script>
+
+</body>

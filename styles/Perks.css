@@ -1,0 +1,390 @@
+/* Reset some basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1rem;
+}
+
+header {
+    background-color: #00703C;
+    /* UFV green */
+    color: #fff;
+    text-align: left;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    overflow: break-word;
+}
+
+.welcomeheader {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#headertitle {
+    line-height: 40px;
+}
+
+#headerimg {
+    position: inherit;
+    width: auto;
+    height: 80px;
+    align-content: center;
+}
+
+.orientationheader {
+    font-size: 0.9rem;
+}
+
+.navbar {
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding-inline: 9vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navigation {
+    flex: 2;
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar a {
+    color: #fff;
+    padding: 0 20px;
+    text-decoration: none;
+    height: 50px;
+    align-content: center;
+}
+
+.navbar a:hover {
+    background-color: #00703C;
+    transition: background-color 0.2s ease-in;
+}
+
+.employeebutton {
+    background-color: #7cb232;
+    height: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.marquee {
+    background: #e8f5e9;
+    border: 3px solid #00703C;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 10px 0;
+    position: relative;
+}
+
+.marquee p {
+    display: inline-block;
+    font-size: 1.2em;
+    font-weight: 500;
+    animation: scroll 10s linear infinite;
+    color: #00703C;
+}
+
+main {
+    flex: 1;
+}
+
+#perks {
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    color: #333;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+}
+
+.perk-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20vw, 1fr));
+    gap: 20px;
+}
+
+.perk-card {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 400px;
+}
+
+.perk-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.perk-card i {
+    font-size: 2.5em;
+    color: #6fa3ef;
+    margin-bottom: 15px;
+}
+
+.perk-card img {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+}
+
+.perk-card h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+    color: #444;
+    font-weight: 500;
+}
+
+.perk-card p {
+    font-size: 1em;
+    color: #555;
+    line-height: 1.5;
+}
+
+#backtotop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    font-size: 17px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#backtotop:hover {
+    background-color: #7cb232;
+    transition: background-color 0.15s ease-in;
+}
+
+footer {
+    color: #fff;
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#instalogo {
+    width: 60px;
+    height: 60px;
+}
+
+.footer1 {
+    background-color: rgb(153, 153, 153);
+    height: 60px;
+    align-items: center;
+    display: flex;
+    font-size: 1.3rem;
+    justify-content: space-around;
+}
+
+.footer2 {
+    background-color: rgb(64, 63, 63);
+    min-height: 10vh;
+    height: auto;
+    align-content: center;
+}
+
+
+@keyframes scroll {
+    0% {
+      transform: translateX(100%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 5vw;
+        align-items: flex-end;
+        gap: 30px;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation a {
+        padding: 10px 0;
+        font-size: 0.9rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar.open .navigation {
+        display: flex;
+    }
+
+    .employeebutton {
+        display: none;
+        /* Hide employee login button (can move to links) */
+    }
+
+    /* Hamburger menu styles */
+    .hamburger {
+        display: flex;
+        /* Show hamburger menu on small screens */
+        flex-direction: column;
+        justify-content: space-around;
+        width: 30px;
+        height: 25px;
+        cursor: pointer;
+    }
+
+    .hamburger div {
+        width: 100%;
+        height: 3px;
+        background-color: #fff;
+        /* Same color as navbar links */
+        transition: all 0.3s ease;
+    }
+
+    /* Hamburger menu animations */
+    .hamburger.active div:nth-child(1) {
+        transform: translateY(10px) rotate(45deg);
+    }
+
+    .hamburger.active div:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active div:nth-child(3) {
+        transform: translateY(-10px) rotate(-45deg);
+    }
+
+    /* Header adjustments */
+    header {
+        flex-direction: column;
+        /* Stack the header elements */
+        height: auto;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #headerimg {
+        height: 50px;
+        /* Reduce logo size */
+    }
+
+    #headertitle {
+        font-size: 1.5rem;
+        line-height: normal;
+        margin: 10px 0;
+    }
+
+
+    /* Navbar adjustments */
+    .navbar {
+        flex-direction: column;
+        /* Stack navigation items */
+        height: auto;
+        padding-inline: 5vw;
+    }
+
+    .navbar a {
+        font-size: 0.9rem;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .employeebutton {
+        height: auto;
+        justify-content: center;
+    }
+
+    .marquee p {
+        display: inline-block;
+        font-size: 1em;
+        font-weight: 500;
+        animation: scroll 10s linear infinite;
+        color: #00703C;
+    }
+
+
+    .perk-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+
+    /* Footer adjustments */
+    .footer1 {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .footer2 {
+        font-size: 0.8rem;
+    }
+
+    #instalogo {
+        height: 40px;
+        width: 40px;
+    }
+
+    /* Back to top button adjustments */
+    #backtotop {
+        bottom: 15px;
+        right: 15px;
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}
