@@ -29,6 +29,7 @@ Navigate to the project folder and open `Home.html` in your browser to view the 
 - No additional setup is required beyond opening the HTML file.
 
 ## Project Structure
+```
 QuickStart-UFV/
 ├── Home.html
 ├── styles/
@@ -38,7 +39,7 @@ QuickStart-UFV/
 ├── images/
 │   └── [image files]
 └── README.md
-
+```
 
 ## Contributor
 
